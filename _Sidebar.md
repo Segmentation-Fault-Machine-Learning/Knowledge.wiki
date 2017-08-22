@@ -4,7 +4,7 @@
   * 🔴 Definição
   * 🔴 Processo de criação de modelo
 # Regressão
-  * 🔴 Simples
+  * [🔴 Simples](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Regressao-Linear-Simples)
   * 🔴 Múltipla
   * 🔴 Polinomial
 # Classificação
