@@ -1,11 +1,13 @@
-* Machine Learning
+![logo](http://www.orangetreeglobal.com/wp-content/uploads/2017/06/brain.png)
+
+# Machine Learning
   * 🔴 Definição
   * 🔴 Processo de criação de modelo
-* Regressão
+# Regressão
   * 🔴 Linear
   * 🔴 Múltipla
   * 🔴 Polinomial
-* Classificação
+# Classificação
   * 🔴 KNN
   * 🔴 SVM
   * 🔴 Naive Bayes
