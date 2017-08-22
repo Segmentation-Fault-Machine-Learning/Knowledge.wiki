@@ -4,7 +4,7 @@
   * 🔴 Definição
   * 🔴 Processo de criação de modelo
 # Regressão
-  * 🔴 Linear
+  * 🔴 Simples
   * 🔴 Múltipla
   * 🔴 Polinomial
 # Classificação
