@@ -5,6 +5,7 @@
   * 🔴 Processo de criação de modelo
 
 # Problema 1 - Bactéria
+  * 🔴 Objetos de Aprendizado
   * 🔴 Análise dos Dados
   * 🔴 Processo de julgamento dos algoritmos
   * 🔴 Support Vector Machines (SVM)
