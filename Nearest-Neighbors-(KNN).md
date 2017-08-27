@@ -7,5 +7,7 @@ O padrão para se calcular a distância entre os dados é a distância euclidian
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=\sqrt{\sum_{i=1}^{n}(p_{i}&space;-&space;q_{i})^{2}}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\sqrt{\sum_{i=1}^{n}(p_{i}&space;-&space;q_{i})^{2}}" title="\sqrt{\sum_{i=1}^{n}(p_{i} - q_{i})^{2}}" /></a>
 
+Onde p e q são os dois pontos que se deseja saber a distância e i é o número de dimensões a se considerar.
+
 Existem duas formas de aplicar esse algoritmo. A primeira delas é determinar o número de vizinhos (k) que se quer consultar para classificar o novo dado. Por exemplo, suponha que ser quer consultar 10 dados vizinhos, utiliza-se k = 10. Outra forma de aplicar o algoritmo é traçando um raio a partir do dado, e o k é igual ao número de dados dentro do raio.
 
