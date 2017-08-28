@@ -5,7 +5,7 @@
   * 🔴 Processo de criação de modelo
 
 # Problema 1 - Bactéria
-  * 🔴 Objetos de Aprendizado
+  * [🔴 Objetos de Aprendizado](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Objetos-de-Apredizagem)
   * [🔴 Análise dos Dados](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/An%C3%A1lise-dos-Dados)
   * 🔴 Processo de julgamento dos algoritmos
   * [🔴 Support Vector Machines (SVC)](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Support-Vector-Machine-(SVM))
