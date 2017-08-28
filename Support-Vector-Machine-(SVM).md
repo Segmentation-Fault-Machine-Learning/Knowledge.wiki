@@ -32,3 +32,8 @@ _"A função de base radial (RBF) é uma função sobre números reais cujos val
 O kernel polynomial possui o método de regressão não-linear, onde segue os mesmos parametros da função de regressão linear, apenas adicionando um grau quadrático para a variavel dependente(X)
 
 ![funçãoPoly](https://wikimedia.org/api/rest_v1/media/math/render/svg/bc6e10cc75097fa66e7e02d6a75491d14a0c4aba)
+
+## Referencias
+
+> Regressão Linear, Capitulo 9 - _http://www.dpi.ufv.br/~peternelli/inf162.www.16032004/materiais/CAPITULO9.pdf_
+> Radial Basis Function - _https://en.wikipedia.org/wiki/Radial_basis_function_
