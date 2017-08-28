@@ -36,4 +36,5 @@ O kernel polynomial possui o método de regressão não-linear, onde segue os me
 ## Referencias
 
 > Regressão Linear, Capitulo 9 - _http://www.dpi.ufv.br/~peternelli/inf162.www.16032004/materiais/CAPITULO9.pdf_
+
 > Radial Basis Function - _https://en.wikipedia.org/wiki/Radial_basis_function_
