@@ -4,10 +4,8 @@ O método Support Vector Machine é um método de classificação supervisionado
 ## Kernel's
 
 ### Linear
-O kernel linear possui o método de calculo estatístico regressão linear
-
-#### Definição regressão linear
-_"A análise de regressão consiste na realização de uma análise estatística com o
+#### Definição
+_"A análise de regressão linear consiste na realização de uma análise estatística com o
 objetivo de verificar a existência de uma relação funcional entre uma variável
 dependente com uma ou mais variáveis independentes. Em outras palavras consiste na
 obtenção de uma equação que tenta explicar a variação da variável dependente pela
@@ -24,3 +22,13 @@ Beta - É outra constante, que representa o declive(coeficiente angular)da reta.
 Xi- Variável explicativa (independente), representa o fator explicativo na equação.
 
 Epsilon - Variável que inclui todos os factores residuais mais os possíveis erros de medição. O seu comportamento é aleatório, devido à natureza dos factores que encerra.
+
+### Radial Basis Function(RBF)
+#### Definição
+_"A função de base radial (RBF) é uma função sobre números reais cujos valores dependem apenas da distância a partir da origem, tal que  ![funçãoRBF](https://wikimedia.org/api/rest_v1/media/math/render/svg/d49ba21d60ed2e96b2fd0373ca38f2edcdfc7b3d)  ou, alternativamente, sobre algum outro ponto c, chamado de centro, tal que  ![satisfaçãoRBF](https://wikimedia.org/api/rest_v1/media/math/render/svg/0dae8b844a00003c285cd09a96a6e575b44a846e)  que satisfaça a propriedade  ![propriedadeRBF](https://wikimedia.org/api/rest_v1/media/math/render/svg/6d12a2dacd1864e64507532baaafaa627b6a5f14)  é uma função radial."_
+
+### Polynomial
+#### Definição
+O kernel polynomial possui o método de regressão não-linear, onde segue os mesmos parametros da função de regressão linear, apenas adicionando um grau quadrático para a variavel dependente(X)
+
+![funçãoPoly](https://wikimedia.org/api/rest_v1/media/math/render/svg/bc6e10cc75097fa66e7e02d6a75491d14a0c4aba)
