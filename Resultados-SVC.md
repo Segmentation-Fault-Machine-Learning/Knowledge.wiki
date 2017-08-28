@@ -39,10 +39,24 @@ Após realizar as alterações previamente citadas, analisa-se qual o **score** 
 
 Mais detalhes sobre este modelo [aqui](https://github.com/Segmentation-Fault-Machine-Learning/Bacteria-Problem/blob/1bb1ebcbeb9e64777470811daadf7c553002c9b1/src/SVC_Improvement_larguraFlageloXcomprimentoFlagelo.ipynb)
 #### Gráfico de variação do parâmetro gamma
+
+![alt text](http://imgur.com/apDYfAu "Gamma variation graph largura x comprimento Flagelo")
+
+E a partir deste gráfico, podemos concluir que qualquer gamma, para **gamma > 0.05**, resulta no mesmo score, portanto, usaremos **gamma = 1** nos próximos modelos.
+
+
 #### Gráfico de variação do parâmetro C
+
+![alt text](http://imgur.com/9jo1xJS "C variation graph largura x comprimento Flagelo")
+
+E a partir deste gráfico, podemos concluir que o valor ótimo de **C = 0.05**, e este será o valor usado nos próximos modelos.
+
 #### Gráfico de variação do parâmetro probability
+
+![alt text](http://imgur.com/zOZH6dO "Graph for probability variation")
 #### Gráfico de variação do parâmetro shrinking
 
+![alt text](http://imgur.com/GxPxTYS "Graph for shrinking variation")
 #### Resultado
 
 Como resultado, fazendo todas as otimizações esperadas, obtivemos como score: **0.95555** 
@@ -65,6 +79,8 @@ Como resultado, fazendo todas as otimizações esperadas, obtivemos como score: 
 Mais detalhes sobre este modelo [aqui](https://github.com/Segmentation-Fault-Machine-Learning/Bacteria-Problem/blob/ea0b933ff860c75eec77bffd33fc0c32d5897f13/src/SVC_Improvement_larguraFlageloXlarguraCorpo.ipynb)
 
 #### Gráfico de variação do parâmetro gamma
+
+
 #### Gráfico de variação do parâmetro C
 #### Gráfico de variação do parâmetro probability
 #### Gráfico de variação do parâmetro shrinking
