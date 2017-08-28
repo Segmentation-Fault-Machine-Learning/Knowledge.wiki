@@ -78,6 +78,7 @@ Como resultado, fazendo todas as otimizações esperadas, obtivemos como score: 
 
 Mais detalhes sobre este modelo [aqui](https://github.com/Segmentation-Fault-Machine-Learning/Bacteria-Problem/blob/ea0b933ff860c75eec77bffd33fc0c32d5897f13/src/SVC_Improvement_larguraFlageloXlarguraCorpo.ipynb)
 
+![plotlargxcomp](http://imgur.com/wOnb6dX.png)
 #### Gráfico de variação do parâmetro gamma
 
 
