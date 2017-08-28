@@ -33,3 +33,5 @@ Nos casos em que os dados não são amostrados uniformemente, a classificação 
 
 A classificação básica do KNN usa pesos uniformes, ou seja, o valor atribuído a um determinado ponto é calculado a partir do valor da maioria dos vizinhos mais próximos. Porém, em algumas circunstâncias, é melhor pesar os vizinhos, de modo que os vizinhos mais próximos contribuam mais para o ajuste. Isso pode ser feito através da palavra chave `weights`. O valor padrão,`weights = uniform` ,atribui pesos uniformes a cada vizinho. `weights = distance` atribui pesos proporcionais ao inverso da distância do ponto de consulta. Alternativamente, pode-se fornecer uma função definida pelo usuário da distância que é usada para calcular os pesos.
 
+# 3. Referências
+[1] http://scikit-learn.org/stable/modules/neighbors.html 
