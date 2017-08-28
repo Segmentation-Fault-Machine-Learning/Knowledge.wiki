@@ -9,6 +9,7 @@
   * 🔴 Análise dos Dados
   * 🔴 Processo de julgamento dos algoritmos
   * 🔴 Support Vector Machines (SVM)
+  * [🔴 Support Vector Machine - Kernels] (https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/SVM-Kernels)
   * [🔴 Nearest Neighbors (KNN)](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Nearest-Neighbors-(KNN))
   * 🔴 Resultados SVM
   * 🔴 Resultados KNN
