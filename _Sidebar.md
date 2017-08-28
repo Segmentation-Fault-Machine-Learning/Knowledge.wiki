@@ -6,7 +6,7 @@
 
 # Problema 1 - Bactéria
   * 🔴 Objetos de Aprendizado
-  * 🔴 Análise dos Dados
+  * [🔴 Análise dos Dados](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/An%C3%A1lise-dos-Dados)
   * 🔴 Processo de julgamento dos algoritmos
   * 🔴 Support Vector Machines (SVC)
   * [🔴 Support Vector Machine - Kernels](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Support-Vector-Machine-(Kernels))
