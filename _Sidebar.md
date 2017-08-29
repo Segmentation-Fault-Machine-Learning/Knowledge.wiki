@@ -2,7 +2,7 @@
 
 # Machine Learning
   * [🔴 Definição](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Defini%C3%A7%C3%A3o)
-  * 🔴 Processo de escolha do modelo
+  * [🔴 Processo de escolha do modelo](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/M%C3%A9todo-de-Escolha-dos-Modelos)
 
 # Problema 1 - Bactéria
   * [🔴 Objetos de Aprendizado](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Objetos-de-Apredizagem)
