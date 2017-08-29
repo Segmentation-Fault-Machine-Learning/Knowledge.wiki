@@ -2,8 +2,9 @@
 
 Nesta página serão listadas os resultados obtidos através dos testes do parâmetro k do algoritmo
 KNN:
-* largura flagelo x comprimento flagelo
-* volume flagelo x volume corpo
+* Largura flagelo x Comprimento flagelo
+* Volume flagelo x Volume corpo
+* Largura Flagelo x Largura Corpo
 
 # Introdução
 
@@ -51,7 +52,7 @@ Os scores alcançados para cada k é demostrado no gráfico abaixo:
 
 ![Scores volume](https://github.com/Segmentation-Fault-Machine-Learning/Bacteria-Problem/blob/gustavo/graph/VolumeCorpoxVolumeFlagelo_kscores.png)
 
-### LarguraFlagelo x LarguraCorpo
+### Largura Flagelo x Largura Corpo
 
 O gráfico abaixo mostra o resultado para a aplicação do método knn para k de 1 até 15
 para as as features largura flagelo e largura do corpo.
