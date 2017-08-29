@@ -17,26 +17,26 @@ Os resultados de cada algorítmo poderá ser encontrados nos seguintes links:
 
 * [Resultados do KNN](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Resultados-KNN)
 
-A análise dessas feactures se encontra no tutorial jupyter nesse linke:
-* [Análise de Feactures](https://github.com/Segmentation-Fault-Machine-Learning/Bacteria-Problem/blob/master/Modelagem/plotando_dados.ipynb)
+A análise dessas features se encontra no tutorial jupyter nesse link:
+* [Análise de Features](https://github.com/Segmentation-Fault-Machine-Learning/Bacteria-Problem/blob/master/Modelagem/plotando_dados.ipynb)
 
 #### Passo 1
 
-Análise das _feactures_ fornecidas e derivadas, para visualizar todas as feactures utilizamos uma técnica chamada T-SNE (_Stochastic Neighbor Embedding_).
+Análise das _features_ fornecidas e derivadas, para visualizar todas as features utilizamos uma técnica chamada T-SNE (_Stochastic Neighbor Embedding_).
 
 ![t-sne](imagens/imagem1.png)
 ___
 #### Passo 2
-  Após essa visão mais geral começamos a plotar as feactures dois a dois.
+  Após essa visão mais geral começamos a plotar as features dois a dois.
 
-Comp. Corpo X Larg. Corpo![facture 1](imagens/imagem2.png)|Comp. Flagelo X Larg. Flagelo![feacture 2](imagens/imagem3.png)
+Comp. Corpo X Larg. Corpo![feature 1](imagens/imagem2.png)|Comp. Flagelo X Larg. Flagelo![feature 2](imagens/imagem3.png)
 -|-
-Vol. Corpo X Vol. Flagelo![feacture 3](imagens/imagem4.png)|Prop. Corpo X Prop. Flagelo ![feacture 4](imagens/imagem5.png)
+Vol. Corpo X Vol. Flagelo![feature 3](imagens/imagem4.png)|Prop. Corpo X Prop. Flagelo ![feature 4](imagens/imagem5.png)
 
 ___
 #### Passo 3
 
-Após a plotagem escolhemos as feacture que estão mais distantes e que existe pouco ruído, depois de alguns testes escolhemos:
+Após a plotagem escolhemos as feature que estão mais distantes e que existe pouco ruído, depois de alguns testes escolhemos:
 
 * Comprimento Flagelo
 * Largura Flagelo
