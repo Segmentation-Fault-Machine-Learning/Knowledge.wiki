@@ -21,24 +21,27 @@ De modo geral o aumento do parâmetro k não melhorou a taxa de acerto do algori
 Os gráficos abaixo mostram a aplicação do algoritmo para quatros features escolhidas
 para serem avaliadas.
 
-### largura flagelo x comprimento flagelo
+### Largura flagelo x comprimento flagelo
 
 O gráfico abaixo mostra o resultado para a aplicação do método knn para k de 1 até 15
 para as as features largura do flagelo e comprimento do flagelo.
 
+![Comprimento x Langura](https://github.com/Segmentation-Fault-Machine-Learning/Bacteria-Problem/blob/gustavo/graph/ComprimentoFlageloxLarguraFlagelo.png)
 
 Os scores alcançados para cada k é demostrado no gráfico abaixo:
 
+![Scores](https://github.com/Segmentation-Fault-Machine-Learning/Bacteria-Problem/blob/gustavo/graph/ComprimentoFlageloxLarguraFlagelo_kscores.png)
 
-### volume flagelo x volume corpo
+### Volume flagelo x volume corpo
 
 O gráfico abaixo mostra o resultado para a aplicação do método knn para k de 1 até 15
 para as as features volume do flagelo e volume do corpo.
 
+![Volume do flagelo X Volume do Corpo](https://github.com/Segmentation-Fault-Machine-Learning/Bacteria-Problem/blob/gustavo/graph/VolumeCorpoxVolumeFlagelo.png)
 
 Os scores alcançados para cada k é demostrado no gráfico abaixo:
 
-
+![Scores volume](https://github.com/Segmentation-Fault-Machine-Learning/Bacteria-Problem/blob/gustavo/graph/VolumeCorpoxVolumeFlagelo_kscores.png)
 
 #### Resultado
 
