@@ -34,4 +34,4 @@ Imagem : http://scikit-learn.org/stable/tutorial/machine_learning_map/index.html
 Sklearn : http://scikit-learn.org/stable/index.html
 
 ### Bibliografia 
-[1] - 
+[1] -  Machine Learning Algorithms and Applications - (Mohssen Mohammed, Muhammad Badruddin Khan, Eihab Bashier Mohammed Bashier, CRC Press, 2017)
