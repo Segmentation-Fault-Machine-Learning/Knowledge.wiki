@@ -40,23 +40,25 @@ Após realizar as alterações previamente citadas, analisa-se qual o **score** 
 Mais detalhes sobre este modelo [aqui](https://github.com/Segmentation-Fault-Machine-Learning/Bacteria-Problem/blob/1bb1ebcbeb9e64777470811daadf7c553002c9b1/src/SVC_Improvement_larguraFlageloXcomprimentoFlagelo.ipynb)
 #### Gráfico de variação do parâmetro gamma
 
-![alt text](http://imgur.com/apDYfAu "Gamma variation graph largura x comprimento Flagelo")
+![gamma variation](http://imgur.com/apDYfAu.png)
 
 E a partir deste gráfico, podemos concluir que qualquer gamma, para **gamma > 0.05**, resulta no mesmo score, portanto, usaremos **gamma = 1** nos próximos modelos.
 
 
 #### Gráfico de variação do parâmetro C
 
-![alt text](http://imgur.com/9jo1xJS "C variation graph largura x comprimento Flagelo")
+![c variation](http://imgur.com/9jo1xJS.png)
 
 E a partir deste gráfico, podemos concluir que o valor ótimo de **C = 0.05**, e este será o valor usado nos próximos modelos.
 
 #### Gráfico de variação do parâmetro probability
 
-![alt text](http://imgur.com/zOZH6dO "Graph for probability variation")
+![probability variation](http://imgur.com/zOZH6dO.png)
+A partir deste gráfico, concluímos que o atributo probability, sendo *true* ou *false*, não interfere no score do modelo.
 #### Gráfico de variação do parâmetro shrinking
 
-![alt text](http://imgur.com/GxPxTYS "Graph for shrinking variation")
+![shrinking variation](http://imgur.com/GxPxTYS.png)
+A partir deste gráfico, concluímos que o atributo shrinking, sendo *true* ou *false*, não interfere no score do modelo.
 #### Resultado
 
 Como resultado, fazendo todas as otimizações esperadas, obtivemos como score: **0.95555** 
@@ -66,10 +68,19 @@ Como resultado, fazendo todas as otimizações esperadas, obtivemos como score: 
 Mais detalhes sobre este modelo [aqui](https://github.com/Segmentation-Fault-Machine-Learning/Bacteria-Problem/blob/0dff80c31af948efe175b23a9eac312d809ca3f0/src/SVC_Improvement_volumeCorpoXvolumeFlagelo.ipynb)
 
 #### Gráfico de variação do parâmetro gamma
-#### Gráfico de variação do parâmetro C
-#### Gráfico de variação do parâmetro probability
-#### Gráfico de variação do parâmetro shrinking
+![gamma variation](http://imgur.com/SyWA1Xy.png)
+E a partir deste gráfico, podemos concluir que o valor ótimo para gamma é **gamma = 0.01**, e este valor será usados nos próximos modelos.
 
+#### Gráfico de variação do parâmetro C
+![C variation](http://imgur.com/Rq9Sq9h.png)
+E a partir deste gráfico, podemos concluir que qualquer C, sendo **C > 0.3**, resulta no score ótimo, então, daqui em diante, usaremos **C = 1** para os próximos modelos
+
+#### Gráfico de variação do parâmetro probability
+![probability variation](http://imgur.com/lGyxJde.png)
+A partir deste gráfico, concluímos que o atributo probability, sendo *true* ou *false*, não interfere no score do modelo.
+#### Gráfico de variação do parâmetro shrinking
+![shrinking variation](http://imgur.com/QpTx0Qu.png)
+A partir deste gráfico, concluímos que o atributo shrinking, sendo *true* ou *false*, não interfere no score do modelo.
 #### Resultado
 
 Como resultado, fazendo todas as otimizações esperadas, obtivemos como score: **0.93333**
@@ -77,15 +88,20 @@ Como resultado, fazendo todas as otimizações esperadas, obtivemos como score: 
 ### largura flagelo x largura corpo
 
 Mais detalhes sobre este modelo [aqui](https://github.com/Segmentation-Fault-Machine-Learning/Bacteria-Problem/blob/ea0b933ff860c75eec77bffd33fc0c32d5897f13/src/SVC_Improvement_larguraFlageloXlarguraCorpo.ipynb)
-
-![plotlargxcomp](http://imgur.com/wOnb6dX.png)
 #### Gráfico de variação do parâmetro gamma
-
-
+![gamma variation](http://imgur.com/AFZeViT.png)
+E a partir deste gráfico podemos concluir que qualquer gamma, sendo **gamma >= 0.4**, leva ao score ótimo. Portanto, daqui em diante usaremos **gamma = 1**.
 #### Gráfico de variação do parâmetro C
+![C variation](http://imgur.com/wJpAATy.png)
+E a partir deste gráfico podemos concluir que qualquer C, sendo **C >= 0.5**, leva ao score ótimo. Portanto, daqui em diante usaremos **C = 1**.
 #### Gráfico de variação do parâmetro probability
+![probability variation](http://imgur.com/ik6Mudv.png)
+A partir deste gráfico, concluímos que o atributo probability, sendo *true* ou *false*, não interfere no score do modelo.
 #### Gráfico de variação do parâmetro shrinking
-
+![shrinking variation](http://imgur.com/vE76beI.png)
+A partir deste gráfico, concluímos que o atributo shrinking, sendo *true* ou *false*, não interfere no score do modelo.
 #### Resultado
 
 Como resultado, fazendo todas as otimizações esperadas, obtivemos como score: **0.97777**
+
+![largura corpo x largura flagelo](http://imgur.com/L0r1cGI.png)
