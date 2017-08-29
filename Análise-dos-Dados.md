@@ -42,6 +42,11 @@ Após a plotagem escolhemos as feacture que estão mais distantes e que existe p
 * Largura Flagelo
 * Volume do Corpo
 * Volume do Flagelo
+
+Segue a plotagem do resultado deste processo
+
+![resultado](imagens/imagem6.png)
+
 ___
 # Referências
 
