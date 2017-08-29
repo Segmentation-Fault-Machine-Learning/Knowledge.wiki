@@ -14,7 +14,15 @@ O parâmetro escolhidos para se realizar as alterações foram:
 Em todos os 2 conjuntos de dados foir escolhido uma variacão entre 1 e 15. 
 
 ## Resultados Gerais
-De modo geral o aumento do parâmetro k não melhorou a taxa de acerto do algoritmo. 
+De modo geral o aumento do parâmetro k não melhorou a taxa de acerto do algoritmo.
+Nós três pares de features valores baixos de k(<5) foram suficientes para se encontrar
+a melhor taxa de acerto como pode ser visto na tabela abaixo: 
+
+|Features     | K | Score |
+|:-----------:|:------------:|:--------:|
+|largura flagelo x largura corpo|[3,5,6,7,8,9,10,11,12,13,14,15]|0.95|
+|largura flagelo x comprimento flagelo|[5,7,8,9,10,11]|0.98|
+|volume flagelo x volume corpo|[1,2]|0.91|
 
 ## Resultados Individuais
 
@@ -49,4 +57,5 @@ O resultado mostra que utilizar as features de largura do flagelo e comprimento 
 tem uma melhor taxa de acerto do que o volume do flagelo e volume do corpo. No primeiro
 caso foi alcançado uma taxde 98% de acerto enquando no segundo o máximo auferido foi
 91%.  
+
 
