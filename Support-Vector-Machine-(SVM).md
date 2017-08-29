@@ -1,7 +1,7 @@
 # SVM
 Uma máquina de vetores de suporte (Support Vector Machine) é um método de aprendizado de máquina, usado para classificação e análise de regressão. "_O SVM padrão toma como entrada um conjunto de dados e prediz, para cada entrada dada, qual de duas possíveis classes a entrada faz parte, o que faz do SVM um classificador linear binário não probabilístico. Dados um conjunto de exemplos de treinamento, cada um marcado como pertencente a uma de duas categorias, um algoritmo de treinamento do SVM constrói um modelo que atribui novos exemplos a uma categoria ou outra_". Os exemplos são representados como pontos no espaço, e então, é encontrada uma linha de separação entre dados de duas classes, comumente chamada de hiperplano, esta linha busca maximizar a distância entre os pontos mais próximos de diferentes classes, os novos exemplos então são preditos como pertencentes a uma categoria baseados em qual o lado do espaço eles são colocados (WIKIPÉDIA, 2017).
 
-Na biblioteca de ([SVM](http://scikit-learn.org/stable/modules/svm.html)) do [scikitlearn](http://scikit-learn.org/), há diferentes kernels com varias funções de estatística para realizar a predição das classificações.
+Na biblioteca de [SVM](http://scikit-learn.org/stable/modules/svm.html) do [scikitlearn](http://scikit-learn.org/), há diferentes kernels com varias funções de estatística para realizar a predição das classificações.
 
 ## Kernel's
 
