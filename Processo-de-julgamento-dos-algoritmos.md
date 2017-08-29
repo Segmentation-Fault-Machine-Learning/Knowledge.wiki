@@ -30,7 +30,7 @@ Analisando o problema à luz de todos esses aspectos, a equipe chegou a conclus�
 
 * Os dados iniciais são rotulados, ou seja, as relações entre os dados das bactérias e os tipos já estão estabelecidos.
 
-* A solução esperada é previsão/classificação de novas bactérias nos rótulos pré-estabelecidos.
+* A solução esperada é a previsão/classificação de novas bactérias nos rótulos pré-estabelecidos.
  
 A aprendizagem supervisionada é usada sempre que se deseja prever um certo resultado de determinadas entradas, e quando se possui um conjunto de entradas e saídas relacionadas/rotuladas [1](#bibliografia). A aprendizagem supervisionada irá criar um modelo a partir de conjuntos de entradas e saídas iniciais, que compõe os dados utilizados na fase de treinamento. O objetivo da aprendizagem supervisionada é prever os resultados para conjuntos de entradas nunca vistos [1](#bibliografia).
 
