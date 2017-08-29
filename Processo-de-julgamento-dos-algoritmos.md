@@ -1,4 +1,4 @@
-## Escolha dos algoritmos
+## Processo de julgamento dos algoritmos
 ___
 
 Na escolha de algoritmos optamos por utilizar o mapa abaixo disponibilizado pelo próprio sklearn:
