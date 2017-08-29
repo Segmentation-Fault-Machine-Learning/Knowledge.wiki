@@ -11,5 +11,5 @@
   * [🔴 Support Vector Machines (SVC)](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Support-Vector-Machine-(SVM))
   * [🔴 Nearest Neighbors (KNN)](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Nearest-Neighbors-(KNN))
   * [🔴 Resultados SVC](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Resultados-SVC)
-  * 🔴 Resultados KNN
+  * [🔴 Resultados KNN](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Resultados-KNN)
   * 🔴 Avaliação
