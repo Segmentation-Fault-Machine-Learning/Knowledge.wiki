@@ -33,6 +33,8 @@ Comp. Corpo X Larg. Corpo![feature 1](imagens/imagem2.png)|Comp. Flagelo X Larg.
 -|-
 Vol. Corpo X Vol. Flagelo![feature 3](imagens/imagem4.png)|Prop. Corpo X Prop. Flagelo ![feature 4](imagens/imagem5.png)
 
+Para as características Volume do Corpo e Volume do Flagelo, foi feita uma aproximação da forma observada das bacterias à um cilindro. Sendo assim, utilizamos a formula de volume do cilindro para derivar ambas características.
+![Bacteria](imagens/bacteria.png)
 ___
 #### Passo 3
 
