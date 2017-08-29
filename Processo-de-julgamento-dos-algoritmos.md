@@ -19,7 +19,7 @@ ___
 
 ### Análise dos dados e do problema
 
-Para avaliação de qual algoritmo se encaixa melhor ao contexto do problema, é necessário identificar a natureza do problema e de sua solução. Os aspectos analisados para decidir quais algoritmos utilizar geralmente são: 
+Para avaliação de qual algoritmo se encaixa melhor ao contexto do problema, é necessário identificar a natureza do problema e de sua solução. Os aspectos analisados para decidir quais algoritmos utilizar geralmente são [2](#bibliografia): 
 
 * O tamanho, a quantidade, e a natureza dos dados.
 * O tempo computacional disponível. 
@@ -67,3 +67,5 @@ Sklearn : http://scikit-learn.org/stable/index.html
 
 ### Bibliografia 
 [1] -  Introduction to Machine Learning with Python_ A Guide for Data Scientists - (Andreas C. Muller & Sarah Guido, O'Reilly Media, 2016)
+
+[2] - (http://blogs.sas.com/content/subconsciousmusings/2017/04/12/machine-learning-algorithm-use/, Visitado 25/08/2017)
