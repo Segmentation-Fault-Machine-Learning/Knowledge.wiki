@@ -61,7 +61,8 @@ A partir deste gráfico, concluímos que o atributo probability, sendo *true* ou
 A partir deste gráfico, concluímos que o atributo shrinking, sendo *true* ou *false*, não interfere no score do modelo.
 #### Resultado
 
-Como resultado, fazendo todas as otimizações esperadas, obtivemos como score: **0.95555** 
+Como resultado, fazendo todas as otimizações esperadas, obtivemos como score: **0.95555**
+![comprimento flagelo x largura flagelo](http://imgur.com/yAAApQf.png) 
 
 ### volume flagelo x volume corpo
 
@@ -84,6 +85,7 @@ A partir deste gráfico, concluímos que o atributo shrinking, sendo *true* ou *
 #### Resultado
 
 Como resultado, fazendo todas as otimizações esperadas, obtivemos como score: **0.93333**
+![volume corpo x volume flagelo](http://imgur.com/EJzYRaz.png)
 
 ### largura flagelo x largura corpo
 
