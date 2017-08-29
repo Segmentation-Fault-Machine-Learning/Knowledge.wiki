@@ -12,3 +12,4 @@
   * [Resultados SVC](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Resultados-SVC)
   * [Resultados KNN](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Resultados-KNN)
   * [Avaliação](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Avaliação)
+  * [Discussões Finais](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Discuss%C3%B5es-Finais)
