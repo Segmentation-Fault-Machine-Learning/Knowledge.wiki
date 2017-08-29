@@ -51,6 +51,17 @@ Os scores alcançados para cada k é demostrado no gráfico abaixo:
 
 ![Scores volume](https://github.com/Segmentation-Fault-Machine-Learning/Bacteria-Problem/blob/gustavo/graph/VolumeCorpoxVolumeFlagelo_kscores.png)
 
+### LarguraFlagelo x LarguraCorpo
+
+O gráfico abaixo mostra o resultado para a aplicação do método knn para k de 1 até 15
+para as as features largura flagelo e largura do corpo.
+
+![Largura flagelo x largura corpo](https://github.com/Segmentation-Fault-Machine-Learning/Bacteria-Problem/blob/gustavo/graph/LarguraFlageloxLarguraCorpo.png)
+
+Os scores alcançados para cada k é demostrado no gráfico abaixo:
+
+![Scores largura flagelo x largura corpo](https://github.com/Segmentation-Fault-Machine-Learning/Bacteria-Problem/blob/gustavo/graph/LarguraFlageloxLarguraCorpo_kscores.png)
+
 #### Resultado
 
 O resultado mostra que utilizar as features de largura do flagelo e comprimento do flagelo 
