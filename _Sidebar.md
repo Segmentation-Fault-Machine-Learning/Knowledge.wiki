@@ -13,3 +13,7 @@
   * [Resultados KNN](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Resultados-KNN)
   * [Avaliação](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Avaliação)
   * [Discussões Finais](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Discuss%C3%B5es-Finais)
+
+ 
+# Problema 2 - E-mails
+  * [Objetos de Aprendizado](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Objetos-de-aprendizado)
