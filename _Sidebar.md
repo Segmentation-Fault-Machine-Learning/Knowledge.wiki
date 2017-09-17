@@ -20,4 +20,4 @@
 
   ### Opções de Processamento de Texto
    * [Stemming](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Stemming)
-   * [NMF (Non-negative Matrix Factorization)]()
+   * [NMF (Non-negative Matrix Factorization)](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/NMF-(Non-negative-Matrix-Factorization))
