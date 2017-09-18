@@ -17,6 +17,7 @@
  
 # Problema 2 - E-mails
   * [Objetos de Aprendizado](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Objetos-de-aprendizado)
+  * [Processamento dos dados](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Processamento-dos-Dados)
 
   ### Opções de Processamento de Texto
    * [Stemming](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Stemming)
