@@ -1,0 +1,2 @@
+# Introdução
+Inicialmente, houve um estudo dos dados para identificação de múltiplas linguagens, estrutura dos e-mails, dentre outras informações. Com o dado compreendido, foram estudadas algumas opções de processamento de texto, sendo elas: Bag of words, TF-IDF, Stemming, Lammatization e Fatorização Não-negativa de Matriz. Os algoritmos de aprendizado de máquina analisados foram executados com combinações destes processamentos, e os resultados foram comparados.
