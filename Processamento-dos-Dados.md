@@ -82,3 +82,18 @@ No *sklearn* esse método é sumarizado em *TfidfVectorizer* que realiza o proce
 
 [1] TfidfVectorizer - [link](http://scikit-learn.org/stable/modules/generated/sklearn.feature_extraction.text.TfidfVectorizer.html#sklearn.feature_extraction.text.TfidfVectorizer)<br>
 [2] Bag Of Words for Beginners Kaggle - [link](https://www.kaggle.com/c/word2vec-nlp-tutorial/details/part-1-for-beginners-bag-of-words)
+
+## LDA (Latent Dirichlet allocation)
+
+LDA é um metodo comum de modelagem de tópicos. Por exemplo, se temos um documento e queremos descobrir se ele é um artigo esportivo, ou um texto de literatura, pode-se aplicar LDA para construir um sistema que olha para outros artigos esportivos e textos de literatura e automaticamente decide se o tópico deste novo documento é de esportes ou de literatura.
+
+Para o LDA, um documento é somente uma coleção de tópicos, onde cada tópicos tem uma probabilidade de gerar uma palavra em particular. Esta probabilidade é determinada olhando cada documento de treino como um "bag of words" criado por uma distribuição através do processo Dirichlet.
+
+Dirichlet é uma distribuição especificada por um parâmetro vetorial **α**, contendo algumas **αi** correspondentes a cada tópicos **i**, que é escrito como **Dir(α)**. A fórmula para computar a função de densidade probabilística para cada tópico vetorial **x** é proporcional ao produto de todos os tópicos **i** de **xiαi**  
+
+Dirichlet is a distribution specified by a vector parameter α containing some αi corresponding to each topic i, which we write as Dir(α). The formula for computing the probability density function for each topic vector x is proportional to the product over all topics i of **xiαi**. xi é a probabilidade que o tópico é i, então, os números em x devem somar 1. 
+
+### Bibliografia
+
+[1] LDA complete explanation - [link](https://en.wikipedia.org/wiki/Latent_Dirichlet_allocation)
+[2] LDA succinct explanation - [link](https://www.quora.com/What-is-a-good-explanation-of-Latent-Dirichlet-Allocation)
