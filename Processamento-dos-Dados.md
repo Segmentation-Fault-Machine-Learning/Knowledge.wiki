@@ -112,3 +112,7 @@ O ponto negativo desse algoritmo é quando os dados são não-lineares.
 
 ### Bibliografia
 Building Machine Learning Systems with Python
+
+# Escolhas
+
+Dadas as opções estudadas, os algoritmos fora analisados utilizando Bag of words, Lammatization e TF-IDF. A comparação entre os resultados com diferentes técnicas está registrada no tópico de [Resultados](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Resultados).
