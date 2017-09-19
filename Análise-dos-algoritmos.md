@@ -1,6 +1,10 @@
 # Processo de escolha
 
+Para decisão dos algoritmos, foi utilizado o mesmo [mapa do scikit-learn](http://scikit-learn.org/stable/tutorial/machine_learning_map/index.html) utilizado no problema anterior. No contexto deste problema, uma predição de categoria, com dados supervisionados e textuais, chegou-se as seguintes opções: Naive Bayes, Linear SVC e SGDClassifier.
+
 ![Mapa de decisão de algoritmo](https://raw.githubusercontent.com/wiki/Segmentation-Fault-Machine-Learning/Knowledge/imagens/imagem.png)
+
+Algumas pesquisas também levaram a análise do algoritmo Passive Agressive. Os algoritmos analisados serão explicados nos tópicos abaixo e comparados no tópico de resultados.
 
 # Opções analisadas 
 
