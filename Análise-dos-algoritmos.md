@@ -1,5 +1,7 @@
 # Processo de escolha
 
+![Mapa de decisão de algoritmo](https://raw.githubusercontent.com/wiki/Segmentation-Fault-Machine-Learning/Knowledge/imagens/imagem.png)
+
 # Opções analisadas 
 
 ## Naive Bayes
