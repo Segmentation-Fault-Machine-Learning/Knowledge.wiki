@@ -20,7 +20,7 @@ O modelo Naive Bayes é fácil de construir e particularmente útil para grandes
 
 O modelo multinomial é uma variante do Naive Bayes muito utilizada para classifição de textos. Essa variante é implementada no scikit-learn e usada para dados distribuidos de forma multinomial. A variante multinomial pode ser usada com contagem de palavras ou com tf-idf.  
 
-O modelo multinomial considera a propabilidade de uma classe como y = (Oy1, Oy2, Oyn), onde  a probabilidade Oy é dada por:
+O modelo multinomial considera a propabilidade de uma classe como ![a](https://raw.githubusercontent.com/wiki/Segmentation-Fault-Machine-Learning/Knowledge/imagens/vetormultinomial.png), onde  a probabilidade ![s](https://raw.githubusercontent.com/wiki/Segmentation-Fault-Machine-Learning/Knowledge/imagens/termomultinomial.png)  é dada por:
 
 ![s](https://raw.githubusercontent.com/wiki/Segmentation-Fault-Machine-Learning/Knowledge/imagens/multinomial.png)
 
