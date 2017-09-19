@@ -45,7 +45,8 @@ NMF é um método de decomposição para dados multivariados e é dado por V = W
 ### Bibliografia
 [1] - Mastering Machine Learning With Python in six steps - (Manohar Swamynathan - Apress, 2017)
 
-
 ## TF-IDF
+
+Uma forma de identificar o quão importante uma palavra é em um documento, é através da **frequência do termo**, isto é, o número de vezes que o termo aparece em um documento. Entretanto, termos muito genéricos e pouco relevantes podem aparecer com frequência, como "the", "is" e "of" da língua inglesa, dessa forma, o inverso da frequência nos documentos é incorporado ao cálculo de forma a estabelecer uma ponderação, 
 
 ### Bibliografia
