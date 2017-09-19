@@ -29,3 +29,19 @@ total de features. O algoritmo polinomial foi escolhido devido a sua capacidade 
 mais de uma feature. No contexto, cada feature representa uma termo encontrado em um documento. 
  
 ## SGD
+
+## Passive Agressive
+
+O algoritmo PA (Passive-Agressive) é algoritmo para aprendizados de larga escala, onde não é necessária uma taxa de aprendizado(na verdade, ele usa a perda como taxa de aprendizado), visto que ele itera sobre as predições e, a partir delas, analisa o modelo construído e, se necessário, muda para adaptar a predição incorreta. 
+
+A forma com que esse algoritmo opera é simples, ele cria um vetor, que tem como intuito separar as amostras de dados, e este vetor possui uma "zona", usada para balizar a posição que o vetor deve ser posicionado, de valor 2, sendo representada pelos valores -1, 0, 1, de forma que as predições devem ser posicionadas em um desses lados. Ao realizar uma nova predição, o algoritmo analise o valor da perdição em relação a origem e o valor que ela deveria receber, e a partir dai, se ela negativa, o modelo é alterado, e se ela for positiva, o modelo permanece o mesmo.
+
+A formula usada para alterar o modelo pode ser representada por: 
+nova dTw = dT(w + yLd)
+         = dTw + yLdTd
+         = dTw + yL = y
+sendo w como o vetor usado até agora para realizar as predições, L sendo o quão perto a perdição incorreta ficou da zona em que deveria estar, e y o quando o novo vetor deve ser movido. Então a partir deste cálculo, podemos perceber que o algoritmo PA move somente o necessário para o modelo a nova predição e torna-la correta.
+
+### Referencia
+
+[1] - [Explained Passive Aggressive Algorithm](https://www.youtube.com/watch?v=TJU8NfDdqNQ)
