@@ -115,8 +115,24 @@ Building Machine Learning Systems with Python
 
 ## Chi-Squared
 
-### Bibliografia
+O algoritmo conhecido como 'chi-squared' é utilizado majoritariamente para seleção de features. O método é utilizado com o intuito de testar o nível de independência entre dois eventos, em machine learning, geralmente é testado o nível te o intuito do método é testar o nível de independência entre uma feature e um target. O grau de independência é dado pelo valor de X², desta forma, você pode gerar um ranking de features com as melhores pontuações, caso o grau de independência seja muito grande, a feature não é muito útil para inferir sobre a classe. O cáculo é dado por: 
 
+![Chi-Squared](https://i.imgur.com/a5y281k.png)
+
+Onde X² é a pontuação para o grau de independência,
+
+Oi é o número de observações em uma classe,
+
+Ei é o número esperado de observações em uma classe, caso não houvesse nenhuma relação entre a feature e o target.
+
+
+
+
+
+### Bibliografia
+[1] - [Feature selectionChi2 Feature selection - Stanford](https://nlp.stanford.edu/IR-book/html/htmledition/feature-selectionchi2-feature-selection-1.html)
+
+[2] - [Chi-Squared For Feature Selection](https://chrisalbon.com/machine-learning/chi-squared_for_feature_selection.html)
 # Escolhas
 
 Dadas as opções estudadas, os algoritmos fora analisados utilizando **Bag of words, Lammatization e TF-IDF**. A comparação entre os resultados com diferentes técnicas está registrada no tópico de [Resultados](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Resultados).
