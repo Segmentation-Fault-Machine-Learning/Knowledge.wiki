@@ -24,4 +24,8 @@ O modelo multinomial considera a propabilidade de uma classe como ![a](https://r
 
 ![s](https://raw.githubusercontent.com/wiki/Segmentation-Fault-Machine-Learning/Knowledge/imagens/multinomial.png)
 
+Onde Nyi é o número de vezes que a feature aparece na classe y e Ny é o numero
+total de features. O algoritmo polinomial foi escolhido devido a sua capacidade de utilizar
+mais de uma feature. No contexto, cada feature representa uma termo encontrado em um documento. 
+ 
 ## SGD
