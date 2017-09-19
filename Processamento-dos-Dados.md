@@ -32,7 +32,7 @@ Assim como o stemming, a lemmatização também possui o objetivo de extrair a r
 
 ### Bibliografia 
 
-[1] - 
+[1] - Stemming and lemmatization (Cambridge University Press, 2008) Disponível em:<https://nlp.stanford.edu/IR-book/html/htmledition/stemming-and-lemmatization-1.html>
 
 [2] - What is the difference between stemming and lemmatization? (Tita Risueño, 2017) Disponível em:<https://blog.bitext.com/what-is-the-difference-between-stemming-and-lemmatization/>
 
