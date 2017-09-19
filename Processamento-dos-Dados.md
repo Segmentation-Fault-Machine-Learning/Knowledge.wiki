@@ -95,5 +95,5 @@ Dirichlet is a distribution specified by a vector parameter Î± containing some Î
 
 ### Bibliografia
 
-[1] - [LDA complete explanation](https://en.wikipedia.org/wiki/Latent_Dirichlet_allocation)
+[1] - [LDA complete explanation](https://en.wikipedia.org/wiki/Latent_Dirichlet_allocation)    
 [2] - [LDA succinct explanation](https://www.quora.com/What-is-a-good-explanation-of-Latent-Dirichlet-Allocation)
