@@ -35,12 +35,7 @@ Assim como o stemming, a lemmatização também possui o objetivo de extrair a r
 [1] - Stemming and lemmatization (Cambridge University Press, 2008) Disponível em:<https://nlp.stanford.edu/IR-book/html/htmledition/stemming-and-lemmatization-1.html>. Acesso em 18 de Setembro de 2017.
 
 [2] - What is the difference between stemming and lemmatization? (Tita Risueño, 2017) Disponível em:<https://blog.bitext.com/what-is-the-difference-between-stemming-and-lemmatization/>. Acesso em 18 de Setembro de 2017.
-## SGD 
 
-O SGD pode ser utilizada como uma técnica de regularização utilizando o SGDClassifier no *sklearn*, temos uma página para SGD dentro da nossa wiki (link na bibliografia).
-
-### Bibliografia
-[1] SGD - [link](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Stochastic-Gradient-Descent)
 ## NMF (Non-negative Matrix Factorization)
 
 O NMF é um algoritmo que permite que você descubra padrões ocultos, ou algumas estruturas temáticas, em uma grande coleção de documentos [1](#bibliografia).
