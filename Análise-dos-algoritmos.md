@@ -28,7 +28,18 @@ Onde Nyi é o número de vezes que a feature aparece na classe y e Ny é o numer
 total de features. O algoritmo polinomial foi escolhido devido a sua capacidade de utilizar
 mais de uma feature. No contexto, cada feature representa uma termo encontrado em um documento. 
  
-## SGD
+## SGD Classifier
+
+O SGD Classifier é um implementação do sklearn de um modelo de aprendizagem linear que aproxima os dados a funções lineares.
+
+Esse módulo é utilizado para regularização de dados dando suporte a regularizações com penalidade, como por exemplo l1, l2 e elasticnet.
+
+l1 e elasticnet: oferece de 'penalidade' à features
+l2: padrão do modelo sklearn, é o regulador padrão para modelos SVMs
+Com este módulo podemos regularizar dados aproximando-os a uma função linear de forma prática, porém, em muitos casos essa aproximação não é muito efetiva.
+
+### Bibliografia
+[1] SGD - [link](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Stochastic-Gradient-Descent)
 
 ## Passive Agressive
 
