@@ -5,7 +5,7 @@ Inicialmente, houve um estudo dos dados para identificação de múltiplas lingu
 
 ## Stemming 
 
-Stemming é o processo de transformação de uma palavra para sua versão 'raíz', ou seja, o processo de stemming utiliza um algoritmo que remove os principais sufixos do idioma [1](#bibliografia). A técnica de stemming, também é conhecida por ser uma forma de normalização que tenta extrair a forma normal de uma palavra. [1](#bibliografia) Por exemplo: 
+Stemming é o processo de transformação de uma palavra para sua versão 'raiz', ou seja, o processo de stemming utiliza um algoritmo que remove os principais sufixos do idioma [1](#bibliografia). A técnica de stemming, também é conhecida por ser uma forma de normalização que tenta extrair a forma normal de uma palavra. [1](#bibliografia) Por exemplo: 
 
 ```
 1. Considere as palavras: 'Carefully', 'Cared', 'Cares', 'Caringly'.
@@ -17,11 +17,24 @@ Stemming é o processo de transformação de uma palavra para sua versão 'raíz
 
 Utilizar a técnica de stemming pode auxiliar a criação de modelos mais compactos, otimizando a performance do processamento de texto. [2](#bibliografia).
 
-
 ### Bibliografia
 [1] - Mastering Machine Learning With Python in six steps - (Manohar Swamynathan - Apress, 2017)
 
 [2] - Introduction to Machine Learning with Python_ A Guide for Data Scientists - (Andreas C. Muller & Sarah Guido, O'Reilly Media, 2016)
+
+## Lemmatization
+
+Assim como o stemming, a lemmatização também possui o objetivo de extrair a raiz de palavras que possuem inflexões, entretanto, o stemming realiza um corte indiscriminado, cortando o fim, ou em alguns casos, o começo da palavra, já a lemmatização leva em consideração a análise morfológica da palavra.
+
+[No artigo](https://blog.bitext.com/what-is-the-difference-between-stemming-and-lemmatization/) de Tita Risueño, do blog Bitext, um verbo grego tem diferentes _stems_ para formas perfeitas e imperfeitas, dessa forma, com o stemming não seria possível relacioná-los com a mesma palavra, mas usando a lemmatização, é possível fazê-lo.
+
+![Exemplo de verbo grego](https://blog.bitext.com/hs-fs/hubfs/Greek%20example%20Bitext.png?t=1505449198111&width=437&height=74&name=Greek%20example%20Bitext.png)
+
+### Bibliografia 
+
+[1] - 
+
+[2] - What is the difference between stemming and lemmatization? (Tita Risueño, 2017) Disponível em:<https://blog.bitext.com/what-is-the-difference-between-stemming-and-lemmatization/>
 
 ## NMF (Non-negative Matrix Factorization)
 
