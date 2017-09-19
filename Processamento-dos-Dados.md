@@ -47,6 +47,9 @@ NMF é um método de decomposição para dados multivariados e é dado por V = W
 
 ## TF-IDF
 
-Uma forma de identificar o quão importante uma palavra é em um documento, é através da **frequência do termo**, isto é, o número de vezes que o termo aparece em um documento. Entretanto, termos muito genéricos e pouco relevantes podem aparecer com frequência, como "the", "is" e "of" da língua inglesa, dessa forma, o inverso da frequência nos documentos é incorporado ao cálculo de forma a estabelecer uma ponderação, 
+Uma forma de identificar o quão importante uma palavra é em um documento, é através da **frequência do termo**, isto é, o número de vezes que o termo aparece em um documento. Entretanto, termos muito genéricos e pouco relevantes podem aparecer com frequência, como "the", "is" e "of" da língua inglesa, dessa forma, o inverso da frequência nos documentos é incorporado ao cálculo de forma a estabelecer uma ponderação, chegando a seguinte fórmula:
+
+![Fórmula TF-IDF](https://deeplearning4j.org/img/tfidf.png)
+##### Fonte: DeepLearning4J (2017) Disponível em:<https://deeplearning4j.org/bagofwords-tf-idf>
 
 ### Bibliografia
