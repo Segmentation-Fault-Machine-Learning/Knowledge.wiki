@@ -32,9 +32,9 @@ Assim como o stemming, a lemmatização também possui o objetivo de extrair a r
 
 ### Bibliografia 
 
-[1] - Stemming and lemmatization (Cambridge University Press, 2008) Disponível em:<https://nlp.stanford.edu/IR-book/html/htmledition/stemming-and-lemmatization-1.html>
+[1] - Stemming and lemmatization (Cambridge University Press, 2008) Disponível em:<https://nlp.stanford.edu/IR-book/html/htmledition/stemming-and-lemmatization-1.html>. Acesso em 18 de Setembro de 2017.
 
-[2] - What is the difference between stemming and lemmatization? (Tita Risueño, 2017) Disponível em:<https://blog.bitext.com/what-is-the-difference-between-stemming-and-lemmatization/>
+[2] - What is the difference between stemming and lemmatization? (Tita Risueño, 2017) Disponível em:<https://blog.bitext.com/what-is-the-difference-between-stemming-and-lemmatization/>. Acesso em 18 de Setembro de 2017.
 
 ## NMF (Non-negative Matrix Factorization)
 
@@ -50,6 +50,12 @@ NMF é um método de decomposição para dados multivariados e é dado por V = W
 Uma forma de identificar o quão importante uma palavra é em um documento, é através da **frequência do termo**, isto é, o número de vezes que o termo aparece em um documento. Entretanto, termos muito genéricos e pouco relevantes podem aparecer com frequência, como "the", "is" e "of" da língua inglesa, dessa forma, o inverso da frequência nos documentos é incorporado ao cálculo de forma a estabelecer uma ponderação, chegando a seguinte fórmula:
 
 ![Fórmula TF-IDF](https://deeplearning4j.org/img/tfidf.png)
-##### Fonte: DeepLearning4J (2017) Disponível em:<https://deeplearning4j.org/bagofwords-tf-idf>
+##### Fonte: DeepLearning4J (2017) Disponível em:<https://deeplearning4j.org/bagofwords-tf-idf>. Acesso em 18 de Setembro de 2017.
 
 ### Bibliografia
+
+[1] - TF-IDF (Wikipédia, 2016). Disponível em:<https://pt.wikipedia.org/wiki/Tf%E2%80%93idf>. Acesso em 18 de Setembro de 2017.
+
+[2] - Term Frequency and Inverse Document Frequency (tf-idf) Using Tidy Data Principles (Julia Silge and David Robinson, 2017). Disponível em:<https://cran.r-project.org/web/packages/tidytext/vignettes/tf_idf.html>. Acesso em 18 de Setembro de 2017.
+
+[3] - Bag of words and TF-IDF (DeepLearning4J, 2017). Disponível em:<https://deeplearning4j.org/bagofwords-tf-idf>. Acesso em 18 de Setembro de 2017.
