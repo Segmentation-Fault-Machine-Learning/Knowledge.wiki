@@ -102,10 +102,11 @@ Dirichlet is a distribution specified by a vector parameter α containing some �
 ## PCA (Principal Component Analysis)
 
 PCA Principal Component Analysis (Analise de componente principal) é um método de extração de features. É um método linear. De maneira geral, o PCA acha uma projeção em uma dimensão com menos espaço. Pode ser usada tanto em classificação quanto em regressão.
+
 Passos:
-1- Centralizar os dados subtraindo a média deles;
-2- Calcular a matriz de covariância;
-3- Calcular os autovotores para a matriz de covariância.
+1. Centralizar os dados subtraindo a média deles;
+2. Calcular a matriz de covariância;
+3. Calcular os autovetores para a matriz de covariância.
 
 O ponto negativo desse algoritmo é quando os dados são não-lineares. 
 
