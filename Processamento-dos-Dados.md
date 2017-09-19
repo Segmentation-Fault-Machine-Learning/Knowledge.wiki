@@ -1,2 +1,33 @@
 # Introdução
 Inicialmente, houve um estudo dos dados para identificação de múltiplas linguagens, estrutura dos e-mails, dentre outras informações. Com o dado compreendido, foram estudadas algumas opções de processamento de texto, sendo elas: Bag of words, TF-IDF, Stemming, Lammatization e Fatorização Não-negativa de Matriz. Os algoritmos de aprendizado de máquina analisados foram executados com combinações destes processamentos, e os resultados foram comparados.
+
+# Opções de processamento
+
+## Stemming 
+
+Stemming é o processo de transformação de uma palavra para sua versão 'raíz', ou seja, o processo de stemming utiliza um algoritmo que remove os principais sufixos do idioma [1](#bibliografia). A técnica de stemming, também é conhecida por ser uma forma de normalização que tenta extrair a forma normal de uma palavra. [1](#bibliografia) Por exemplo: 
+
+```
+1. Considere as palavras: 'Carefully', 'Cared', 'Cares', 'Caringly'.
+
+2. Nesse caso, o algoritmo remove todos os sufixos da língua inglesa. ('fully','es','ed','s' etc..)
+ 
+3. O retorno para todas as palavras descritas no item 1, seria a palavra 'care', que seria então, a versão raíz de todas as expressões citadas no item 1.
+```
+
+Utilizar a técnica de stemming pode auxiliar a criação de modelos mais compactos, otimizando a performance do processamento de texto. [2](#bibliografia).
+
+
+### Bibliografia
+[1] - Mastering Machine Learning With Python in six steps - (Manohar Swamynathan - Apress, 2017)
+
+[2] - Introduction to Machine Learning with Python_ A Guide for Data Scientists - (Andreas C. Muller & Sarah Guido, O'Reilly Media, 2016)
+
+## NMF (Non-negative Matrix Factorization)
+
+O NMF é um algoritmo que permite que você descubra padrões ocultos, ou algumas estruturas temáticas, em uma grande coleção de documentos [1](#bibliografia).
+
+NMF é um método de decomposição para dados multivariados e é dado por V = WH, onde V é o produto das matrizes W e H. W é uma matriz de classificação de palavras, geralmente classificadas por sua frequência, enquanto H é a matriz de coeficientes, onde cada linha é uma feature. As três matrizes não possuem elementos negativos [1](#bibliografia).
+
+### Bibliografia
+[1] - Mastering Machine Learning With Python in six steps - (Manohar Swamynathan - Apress, 2017)
