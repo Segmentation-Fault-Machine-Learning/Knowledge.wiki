@@ -18,7 +18,6 @@
 # Problema 2 - E-mails
   * [Objetos de Aprendizado](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Objetos-de-aprendizado)
   * [Processamento dos dados](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Processamento-dos-Dados)
-
-  ### Opções de Processamento de Texto
-   * [Stemming](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Stemming)
-   * [NMF (Non-negative Matrix Factorization)](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/NMF-(Non-negative-Matrix-Factorization))
+  * [Análise dos algoritmos](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/An%C3%A1lise-dos-algoritmos)
+  * [Resultados](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Resultados)
+  * [Avaliação]()
