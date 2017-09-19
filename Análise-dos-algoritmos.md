@@ -37,9 +37,9 @@ O algoritmo PA (Passive-Agressive) é algoritmo para aprendizados de larga escal
 A forma com que esse algoritmo opera é simples, ele cria um vetor, que tem como intuito separar as amostras de dados, e este vetor possui uma "zona", usada para balizar a posição que o vetor deve ser posicionado, de valor 2, sendo representada pelos valores -1, 0, 1, de forma que as predições devem ser posicionadas em um desses lados. Ao realizar uma nova predição, o algoritmo analise o valor da perdição em relação a origem e o valor que ela deveria receber, e a partir dai, se ela negativa, o modelo é alterado, e se ela for positiva, o modelo permanece o mesmo.
 
 A formula usada para alterar o modelo pode ser representada por: 
-nova dTw = dT(w + yLd)
-         = dTw + yLdTd
-         = dTw + yL = y
+nova dTw = dT(w + yLd)  
+         = dTw + yLdTd  
+         = dTw + yL = y  
 sendo w como o vetor usado até agora para realizar as predições, L sendo o quão perto a perdição incorreta ficou da zona em que deveria estar, e y o quando o novo vetor deve ser movido. Então a partir deste cálculo, podemos perceber que o algoritmo PA move somente o necessário para o modelo a nova predição e torna-la correta.
 
 ### Referencia
