@@ -20,4 +20,3 @@
   * [Processamento dos dados](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Processamento-dos-Dados)
   * [Análise dos algoritmos](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/An%C3%A1lise-dos-algoritmos)
   * [Resultados](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Resultados)
-  * [Avaliação]()
