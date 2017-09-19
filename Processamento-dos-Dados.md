@@ -45,6 +45,17 @@ NMF é um método de decomposição para dados multivariados e é dado por V = W
 ### Bibliografia
 [1] - Mastering Machine Learning With Python in six steps - (Manohar Swamynathan - Apress, 2017)
 
+
+## Count Ocurrences - (Vetorização)
+
+É um algoritmo que registra o número de ocorrências de uma determinada palavra no texto, salvando suas ocorrências em uma matriz esparsa este método e utilizado para transformar o texto em uma grandeza discreta.   
+
+No *sklearn* este método é implementado pela classe *CountVectorizer* que oferece suporte a *n_grams*, *stop_words* dentre outros.
+
+### Bibliografia
+
+[1] - CountVectorizer Documentation - [link](http://scikit-learn.org/stable/modules/generated/sklearn.feature_extraction.text.CountVectorizer.html)
+
 ## TF-IDF
 
 Uma forma de identificar o quão importante uma palavra é em um documento, é através da **frequência do termo**, isto é, o número de vezes que o termo aparece em um documento. Entretanto, termos muito genéricos e pouco relevantes podem aparecer com frequência, como "the", "is" e "of" da língua inglesa, dessa forma, o inverso da frequência nos documentos é incorporado ao cálculo de forma a estabelecer uma ponderação, chegando a seguinte fórmula:
@@ -59,3 +70,15 @@ Uma forma de identificar o quão importante uma palavra é em um documento, é a
 [2] - Term Frequency and Inverse Document Frequency (tf-idf) Using Tidy Data Principles (Julia Silge and David Robinson, 2017). Disponível em:<https://cran.r-project.org/web/packages/tidytext/vignettes/tf_idf.html>. Acesso em 18 de Setembro de 2017.
 
 [3] - Bag of words and TF-IDF (DeepLearning4J, 2017). Disponível em:<https://deeplearning4j.org/bagofwords-tf-idf>. Acesso em 18 de Setembro de 2017.
+
+
+## Bag of words
+
+O conjunto de processamentos composto por: tokenização, vetorização e normalização dos dados é tão comum que tem um nome próprio: **Bag of Words**, essa técnica é capaz de processar o texto para medidas discretas e analisar trechos do texto.
+
+No *sklearn* esse método é sumarizado em *TfidfVectorizer* que realiza o processamento em matriz esparsa do texto, executa o método TfidfTransfom e gera o dado resultante, com opções de retirar *stop words*, analisar *n-grams* no texto dentre outros.
+
+### Bibliografia
+
+[1] TfidfVectorizer - [link](http://scikit-learn.org/stable/modules/generated/sklearn.feature_extraction.text.TfidfVectorizer.html#sklearn.feature_extraction.text.TfidfVectorizer)<br>
+[2] Bag Of Words for Beginners Kaggle - [link](https://www.kaggle.com/c/word2vec-nlp-tutorial/details/part-1-for-beginners-bag-of-words)
