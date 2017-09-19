@@ -44,3 +44,8 @@ NMF é um método de decomposição para dados multivariados e é dado por V = W
 
 ### Bibliografia
 [1] - Mastering Machine Learning With Python in six steps - (Manohar Swamynathan - Apress, 2017)
+
+
+## TF-IDF
+
+### Bibliografia
