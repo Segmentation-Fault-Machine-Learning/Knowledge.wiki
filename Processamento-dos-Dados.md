@@ -140,4 +140,4 @@ Ei é o número esperado de observações em uma classe, caso não houvesse nenh
 [2] - [Chi-Squared For Feature Selection](https://chrisalbon.com/machine-learning/chi-squared_for_feature_selection.html)
 # Escolhas
 
-Dadas as opções estudadas, os algoritmos fora analisados utilizando **Bag of words, Lammatization e TF-IDF**. A comparação entre os resultados com diferentes técnicas está registrada no tópico de [Resultados](https://github.com/Segmentation-Fault-Machine-Learning/Emails-Problem/blob/master/20_new_groups_classification.ipynb).
+Dadas as opções estudadas, os algoritmos fora analisados utilizando **Bag of words, Lemmatization e TF-IDF**. A comparação entre os resultados com diferentes técnicas está registrada no tópico de [Resultados](https://github.com/Segmentation-Fault-Machine-Learning/Emails-Problem/blob/master/20_new_groups_classification.ipynb).
