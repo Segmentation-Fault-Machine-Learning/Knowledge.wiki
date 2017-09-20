@@ -14,6 +14,8 @@ Stemming é o processo de transformação de uma palavra para sua versão 'raiz'
  
 3. O retorno para todas as palavras descritas no item 1, seria a palavra 'care', que seria então, a versão raíz de todas as expressões citadas no item 1.
 ```
+![stemming](https://www.codeschool.com/blog/2016/03/25/machine-learning-working-with-stop-words-stemming-and-spam/2.gif)    
+_Stemming_ (Fonte: codeschool.com)    
 
 Utilizar a técnica de stemming pode auxiliar a criação de modelos mais compactos, otimizando a performance do processamento de texto. [2](#bibliografia).
 
@@ -51,6 +53,9 @@ NMF é um método de decomposição para dados multivariados e é dado por V = W
 É um algoritmo que registra o número de ocorrências de uma determinada palavra no texto, salvando suas ocorrências em uma matriz esparsa este método e utilizado para transformar o texto em uma grandeza discreta.   
 
 No *sklearn* este método é implementado pela classe *CountVectorizer* que oferece suporte a *n_grams*, *stop_words* dentre outros.
+
+![stopwords](https://www.codeschool.com/blog/2016/03/25/machine-learning-working-with-stop-words-stemming-and-spam/0.gif)   
+Retirando _Stop-Words_ (Fonte: codeschool.com)    
 
 ### Bibliografia
 
