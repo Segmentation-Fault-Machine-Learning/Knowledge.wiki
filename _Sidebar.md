@@ -20,3 +20,9 @@
   * [Processamento dos dados](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Processamento-dos-Dados)
   * [Análise dos algoritmos](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/An%C3%A1lise-dos-algoritmos)
   * [Resultados](https://github.com/Segmentation-Fault-Machine-Learning/Emails-Problem/blob/master/20_new_groups_classification.ipynb)
+
+# Problema 3 - Blogs
+  * [Objetos de Aprendizado]()
+  * [Análise dos algoritmos]()
+  * [Random Forest](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Random-Forest)
+  * [Resultados]()
