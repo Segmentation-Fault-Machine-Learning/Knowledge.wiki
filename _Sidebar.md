@@ -22,7 +22,7 @@
   * [Resultados](https://github.com/Segmentation-Fault-Machine-Learning/Emails-Problem/blob/master/20_new_groups_classification.ipynb)
 
 # Problema 3 - Blogs
-  * [Objetos de Aprendizado]()
+  * [Objetos de Aprendizado](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Objetos-de-Aprendizagem)
   * [Análise dos algoritmos]()
   * [Random Forest](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Random-Forest)
   * [Regressão Linear](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Regressão-Linear)
