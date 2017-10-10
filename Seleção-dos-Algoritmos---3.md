@@ -1,5 +1,4 @@
 
-## Seleção dos Algoritmos 
 Para a escolha dos algoritmos implementados neste problema decidimos usar como base os algoritmos listados no artigo disponível no seguinte link: http://www.cs.bme.hu/~buza/pdfs/gfkl_buza_social_media.pdf . Neste artigo, o autor cita 6 algoritmos:
 - MLP   
 - KNN   
