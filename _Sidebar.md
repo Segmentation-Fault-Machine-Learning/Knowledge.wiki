@@ -23,7 +23,7 @@
 
 # Problema 3 - Blogs
   * [Objetos de Aprendizado](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Objetos-de-Aprendizagem)
-  * [Análise dos algoritmos]()
+  * [Seleção dos algoritmos](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Sele%C3%A7%C3%A3o-dos-Algoritmos)
   * [Random Forest](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Random-Forest)
   * [Regressão Linear](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Regressão-Linear)
   * [Resultados]()
