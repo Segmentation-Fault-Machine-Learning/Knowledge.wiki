@@ -8,5 +8,13 @@ A árvore de decisão cria modelos de regressão ou classificação sob a forma 
 
 ![](http://chem-eng.utoronto.ca/~datamining/dmc/images/Decision_tree_r1.png)
 
+# A Random Forest
+
+Conhecendo o conceito de árvores de decisão, o que a Random Forest faz é a utilização de várias árvores e a combinação de suas decisões para fazer as predições. Isto é feito nos seguintes passos:
+
+1. Obtém-se N amostras do dado original, onde N é o número de árvores desejadas
+2. Para cada amostra, é criada uma árvore de classificação ou regressão com as seguintes modificações: Para cada nó, ao invés de escolher o melhor subconjunto em relação a todos os preditores, são escolhidos M preditores randomicamente, e é escolhido o melhor subconjunto em relação a estes preditores escolhidos.
+3. Por fim, as predições de cada árvore são combinadas através de média
+
 
 
