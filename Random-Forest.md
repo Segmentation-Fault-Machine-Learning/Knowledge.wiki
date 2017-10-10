@@ -16,5 +16,10 @@ Conhecendo o conceito de árvores de decisão, o que a Random Forest faz é a ut
 2. Para cada amostra, é criada uma árvore de classificação ou regressão com as seguintes modificações: Para cada nó, ao invés de escolher o melhor subconjunto em relação a todos os preditores, são escolhidos M preditores randomicamente, e é escolhido o melhor subconjunto em relação a estes preditores escolhidos.
 3. Por fim, as predições de cada árvore são combinadas através de média
 
+# Referências
 
+[1] LIAW, Andy et al. Classification and regression by randomForest. R news, v. 2, n. 3, p. 18-22, 2002.
 
+[2] SAYAD, Saed. Decision Tree - Regression. Disponívem em:<http://chem-eng.utoronto.ca/~datamining/dmc/decision_tree_reg.htm>. Acesso em 10 de Outubro de 2017.
+
+[3] SCIKIT LEARN. RandomForestRegressor. Dipsponívem em:<http://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestRegressor.html>. Acesso em 10 de Outubro de 2017.
