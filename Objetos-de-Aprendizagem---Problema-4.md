@@ -1,0 +1,8 @@
+- [ ] Estudar Visualização dos dados.
+- [ ] Aprender algoritmos de Clusterização.
+- [ ] Analisar como será feita a Avaliação da clusterização obtida.
+- [ ] Estudar sobre análises intra e inter-cluster.
+- [ ] Analisar formas de engajamento do grupo.
+- [ ] Estudar sobre análise de outliners.
+- [ ] Verificação e otimização do algoritmo através de feature selection.
+- [ ] Estudar redução de dimensionalidade (SAFM, usando Corrone).
