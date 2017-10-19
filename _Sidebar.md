@@ -30,3 +30,4 @@
 
 # Problema 4 - Artigos
 * [Objetos de Aprendizado](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Objetos-de-Aprendizagem---Problema-4)
+* [Planejamento de execução - P4]()
