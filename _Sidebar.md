@@ -27,3 +27,6 @@
   * [Random Forest](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Random-Forest)
   * [Regressão Linear](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Regressão-Linear)
   * [Resultados]()
+
+# Problema 4 - Artigos
+* [Objetos de Aprendizado]
