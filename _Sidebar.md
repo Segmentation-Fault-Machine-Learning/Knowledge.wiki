@@ -29,4 +29,4 @@
   * [Resultados]()
 
 # Problema 4 - Artigos
-* [Objetos de Aprendizado]
+* [Objetos de Aprendizado](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Objetos-de-Aprendizagem---Problema-4)
