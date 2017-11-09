@@ -11,4 +11,6 @@ Onde,  <br>
 
 Quanto maior o valor dessa proporção, mais coesos serão os clusters (variação baixa dentro do cluster) e mais distintos/separados serão os clusters individuais (variação alta entre clusters). 
 
-# SSI(Simple Structure Index).
+# SSI (Simple Structure Index).
+
+O Simple Structure Index combina três elementos que influenciam a interpretabilidade de uma solução: a diferença máxima de cada variável entre os clusters, os tamanhos dos clusters mais contrastantes e o desvio de uma variável nos centros do cluster em comparação com a média geral. Esses três elementos são multiplicativamente combinados e normalizados para dar um valor entre 0 e 1
