@@ -2,7 +2,7 @@
 
 K Means é um método bastante conhecido para análise de clustering em data mining, e este método possui um funcionamento bastante simples que será explicado abaixo:
 
-Por ser um algoritmo de clustering, o funcionamento básico do K Means, e o que se espera do algoritmo, é a realização de agrupamentos automáticos de dados, de acordo com seu grau de semelhança. A figura abaixo ilustra bem um exemplo simples do resultado esperado após a implementação do K Means: 
+Por ser um algoritmo de clustering, o funcionamento básico do K Means, e o que se espera do algoritmo, é a realização de agrupamentos automáticos de dados de acordo com seu grau de semelhança. A figura abaixo ilustra bem um exemplo simples do resultado esperado após a implementação do K Means: 
 
 
 ![before-after](https://i.imgur.com/LMEI2TB.png)
