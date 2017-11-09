@@ -32,5 +32,5 @@
 * [Objetos de Aprendizado](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Objetos-de-Aprendizagem---Problema-4)
 * [Planejamento de execução - P4](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Planejamento---P4)
 * [KMeans](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Clusterização-usando-o-KMeans)
-* [Métodos de Avaliação](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Calinski-Harabasz)
+* [Métodos de Avaliação](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/M%C3%A9todos-de-Avalia%C3%A7%C3%A3o-do-K-no-K-Means)
 * [Resultados](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Resultados-Problema-4)
