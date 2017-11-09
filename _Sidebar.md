@@ -33,4 +33,4 @@
 * [Planejamento de execução - P4](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Planejamento---P4)
 * [KMeans]()
 * [Método de Avaliacão](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Calinski-Harabasz)
-* [Resultados]()
+* [Resultados](https://github.com/Segmentation-Fault-Machine-Learning/Knowledge/wiki/Resultados-Problema-4)
